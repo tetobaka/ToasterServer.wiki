@@ -1,1 +1,1 @@
-Welcome to the Messenger wiki!
+Вики проекта социальной сети TOASTER!
